@@ -14,3 +14,4 @@ Here they are:
 * __Grape leaves__ - they will appear when grape bush saplings grows up. Can be gathered by destroying it with shears.
 * __Grape bush sapling__ - can be found in dungeons.
 * __Barrel__ - used to make brews.
+* __Sandstone slabs__ - can be crafted by combining 3 sandstones.
