@@ -63,6 +63,17 @@ Shaped recipe:
 ```
 Quantity out: **1**
 
+#### Sandstone slab:
+Shaped recipe:
+```
++---+---+---+
+| # | # | # |
++---+---+---+
+
+'#' - Sandstone
+```
+Quantity out: **3**
+
 #### Grape bush sapling:
 Shapeless recipe: **grape**, **bone meal**\
 Quantity out: **1**
