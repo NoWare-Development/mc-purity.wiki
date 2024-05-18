@@ -4,3 +4,4 @@
 ## Changes
 * __Sheeps__ now refill their fleece.
 * __Cows__ now... poop... sorry.
+* __Pig Zombies__ don't hold golden swords.
