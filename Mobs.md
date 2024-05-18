@@ -1,0 +1,1 @@
+* __Dead Miner__ - can be found deep in caves. Drops the pickaxe that he holds.
